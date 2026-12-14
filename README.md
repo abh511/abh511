@@ -1,167 +1,397 @@
 <h1 align="center">Abhishek Bhosale</h1>
-<p align="center"><b>Machine Learning • GenAI • Python Backends</b></p>
+
+<h3 align="center">
+Python Backend Engineering • Generative AI • Applied AI
+</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhishek-bhosale-6b0760292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhishekbhosale0511@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/abh511?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  Building reliable backend systems, intelligent applications,
+  and retrieval-augmented AI solutions.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhishek-bhosale-6b0760292/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:abhishekbhosale0511@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/abh511?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 👋 About me
+## About Me
 
-I'm a final-year Computer Engineering student (Honours in Data Science) in Pune. I like projects that are measured against a baseline, tested, and packaged so someone else can actually run them. Lately that means RAG over long documents, LLM agents that write SQL safely, and forecasting models that are evaluated honestly.
+I'm a final-year Computer Engineering student with Honours in
+Data Science at Savitribai Phule Pune University, interested in
+building reliable software systems and practical AI applications.
+
+My work focuses on Python backend development, REST APIs,
+database architecture, retrieval-augmented generation (RAG),
+LLM-powered applications, and machine learning systems.
+
+I approach projects with an engineering mindset, emphasizing
+modular architecture, automated testing, reproducibility,
+performance evaluation, and maintainability.
 
 ```python
 abhishek = {
-    "based_in":   "Pune, India",
-    "studying":   "B.E. Computer Engineering (Hons. Data Science) @ NMIET, SPPU",
-    "graduating": 2027,
-    "cgpa":       8.57,
-    "building":   ["RAG systems", "LLM agents", "ML forecasting", "FastAPI backends"],
-    "daily_os":   "Ubuntu",
-    "open_to":    "Software / ML / GenAI internships",
+    "location": "Pune, India",
+    "education": "B.E. Computer Engineering (Hons. Data Science)",
+    "university": "Savitribai Phule Pune University",
+    "graduation": "June 2027",
+    "cgpa": 8.57,
+    "interests": [
+        "Backend Engineering",
+        "Generative AI",
+        "Applied AI",
+        "Machine Learning",
+        "Database Systems"
+    ],
+    "currently_building": [
+        "RESTful Backend Services",
+        "LLM-powered Applications",
+        "RAG Pipelines",
+        "Text-to-SQL Systems"
+    ],
+    "development_environment": "Linux (Ubuntu)",
+    "open_to_work": True
 }
 ```
 
 ---
 
-## 🚀 Featured projects
+## Featured Projects
 
-### 🗄️ [AskDB](https://github.com/abh511/askDB): ask your database a question in plain English
+### 01. Conduit — Python Backend Engineering
 
-![status](https://img.shields.io/badge/status-in_progress-orange?style=flat-square)
-![eval](https://img.shields.io/badge/eval_set-100_hand--checked_questions-blue?style=flat-square)
-![safety](https://img.shields.io/badge/safety_layers-4-success?style=flat-square)
-![db](https://img.shields.io/badge/data-9_tables_%C2%B7_~100K_orders-informational?style=flat-square)
+![Coverage](https://img.shields.io/badge/Test_Coverage-99%25-success?style=flat-square)
+![Tests](https://img.shields.io/badge/Automated_Tests-63-blue?style=flat-square)
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
 
-Type a business question, get back the SQL, a result table, a chart and a one-line answer, over a 9-table e-commerce database in PostgreSQL.
+A backend engineering project focused on building maintainable,
+testable, and reliable API-driven software.
 
-- Only the two generation steps call the LLM; everything else is plain, unit-tested Python
-- Four safety layers: a sqlglot guard (single `SELECT`, known tables only), a read-only DB role, a 5 s timeout and a 500-row limit
-- 100 hand-checked questions in three difficulty tiers, plus a test that keeps few-shot examples out of the eval set
+**Engineering Highlights**
+
+- Modular backend architecture with separation of concerns.
+- RESTful API development and database integration.
+- Automated testing with 63 tests and 99% test coverage.
+- Emphasis on code quality, reliability, and maintainability.
+
+**Engineering Focus**
+
+`Backend Development` `REST APIs` `Database Integration`
+`Automated Testing` `Software Architecture`
+
+---
+
+### 02. [AskDB](https://github.com/abh511/askDB) — Natural Language to SQL
+
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Evaluation](https://img.shields.io/badge/Evaluation-100_Questions-blue?style=flat-square)
+![Safety](https://img.shields.io/badge/Safety_Layers-4-success?style=flat-square)
+![Database](https://img.shields.io/badge/Database-9_Tables_|_100K_Orders-informational?style=flat-square)
+
+An LLM-powered text-to-SQL system that enables users to query
+relational databases using natural language and receive SQL
+queries, structured results, visualizations, and explanations.
+
+**Engineering Highlights**
+
+- Schema retrieval and dynamic few-shot example selection
+  for context-aware SQL generation.
+- PostgreSQL e-commerce database containing nine relational
+  tables and approximately 100,000 orders.
+- Four-layer SQL safety architecture using SQLGlot validation,
+  read-only database access, query timeouts, and row limits.
+- Five-second query timeout and a maximum 500-row result limit.
+- Evaluation dataset of 100 manually verified questions
+  across three difficulty levels.
+- Evaluation isolation to prevent few-shot data leakage.
+- Deterministic Python components for non-generation operations.
 
 <details>
-<summary><b>How it works</b></summary>
-<br/>
+<summary><b>System Architecture</b></summary>
 
 ```mermaid
-flowchart LR
-    Q([Question in plain English]) --> S[Schema retrieval]
-    S --> F[Few-shot example selection]
-    F --> G[SQL generation]
-    G --> V{sqlglot guard}
-    V -- safe --> DB[(PostgreSQL<br/>read-only role)]
-    V -- rejected --> G
-    DB -- error --> G
-    DB -- rows --> A([SQL + table + chart + answer])
+flowchart TD
+    A[User Question] --> B[Schema Retrieval]
+    B --> C[Few-shot Example Selection]
+    C --> D[LLM SQL Generation]
+    D --> E{SQL Safety Validation}
+    E -->|Valid| F[Read-only PostgreSQL]
+    E -->|Rejected| G[Query Correction]
+    G --> D
+    F --> H[Result Processing]
+    H --> I[Table and Visualization]
+    H --> J[Natural Language Answer]
 ```
 
 </details>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
-  <img src="https://img.shields.io/badge/sqlglot-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+**Tech Stack**
+
+`Python` `FastAPI` `PostgreSQL` `LangChain` `Groq`
+`ChromaDB` `SQLGlot` `MLflow` `Docker`
 
 ---
 
-### 🌍 [EnviroWatch AI](https://github.com/abh511/EAI): environmental risk monitoring and forecasting
+### 03. [AwarePDF](https://github.com/abh511/AwarePDF) — Hybrid RAG System
 
-![accuracy](https://img.shields.io/badge/balanced_accuracy-91%25_%28baseline_80%25%29-success?style=flat-square)
-![recall](https://img.shields.io/badge/high--risk_periods_caught-98%25-success?style=flat-square)
-![tests](https://img.shields.io/badge/tests-25_automated-brightgreen?style=flat-square)
+![Indexing](https://img.shields.io/badge/Pages_Indexed-1%2C126-blueviolet?style=flat-square)
+![Processing](https://img.shields.io/badge/Indexing_Time-~5_Minutes-success?style=flat-square)
+![Latency](https://img.shields.io/badge/Response_Time-5--8_Seconds-blue?style=flat-square)
+![Citations](https://img.shields.io/badge/Source_Citations-Enabled-success?style=flat-square)
 
-A full-stack platform that tracks 7 environmental indicators (air, water, noise, emissions, waste, urban heat, groundwater) across 20 locations in Pune and Mumbai, with alerts, 48-hour forecasts and an interactive risk map.
+A retrieval-augmented generation system designed for
+large engineering textbooks and technical documents,
+supporting contextual question answering, source citations,
+diagram retrieval, and structured summarization.
 
-- Random Forest + XGBoost ensemble that forecasts risk 3 hours ahead, validated on a time split of simulated sensor data
-- Anomaly detection that mixes physical-limit rules with an Isolation Forest to flag faulty sensor readings
-- Site-suitability engine that scores 12 building types, plus a what-if simulator for traffic, industry and weather
-- Supabase PostgreSQL storage with migrations, seeding scripts and a CSV fallback
+**Engineering Highlights**
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-</p>
+- Hybrid retrieval combining dense vector search and
+  BM25 lexical retrieval.
+- Reciprocal Rank Fusion (RRF) for combining retrieval results.
+- Cross-encoder reranking for improved contextual relevance.
+- Layout-aware document processing using Docling.
+- Preservation of page numbers, section metadata, and
+  structured table information.
+- Background diagram captioning using a vision model.
+- File-hash-based resumable document processing.
+- Indexed 1,126 pages in approximately five minutes,
+  with observed response times of five to eight seconds.
+
+<details>
+<summary><b>System Architecture</b></summary>
+
+```mermaid
+flowchart TD
+    A[PDF Document] --> B[Docling Processing]
+    B --> C[Layout-aware Chunking]
+    C --> D[Vector Index]
+    C --> E[BM25 Index]
+
+    Q[User Question] --> F[Dense Retrieval]
+    Q --> G[Sparse Retrieval]
+
+    D --> F
+    E --> G
+
+    F --> H[Reciprocal Rank Fusion]
+    G --> H
+    H --> I[Cross-Encoder Reranking]
+    I --> J[Context Construction]
+    J --> K[LLM Generation]
+    K --> L[Answer with Source Citations]
+```
+
+</details>
+
+**Tech Stack**
+
+`Python` `FastAPI` `Docling` `ChromaDB` `BM25`
+`Sentence Transformers` `Groq` `Docker`
 
 ---
 
-### 📚 [AwarePDF](https://github.com/abh511/AwarePDF): a study assistant for engineering textbooks
+### 04. [EnviroWatch AI](https://github.com/abh511/EAI) — Environmental Intelligence Platform
 
-![index](https://img.shields.io/badge/1%2C126_pages_indexed_in-~5_min-blueviolet?style=flat-square)
-![latency](https://img.shields.io/badge/answers_in-5--8_s-blueviolet?style=flat-square)
-![citations](https://img.shields.io/badge/answers_cite-page_numbers-informational?style=flat-square)
+![Accuracy](https://img.shields.io/badge/Balanced_Accuracy-91%25-success?style=flat-square)
+![Baseline](https://img.shields.io/badge/Baseline-80%25-blue?style=flat-square)
+![Recall](https://img.shields.io/badge/High_Risk_Recall-98%25-success?style=flat-square)
+![Tests](https://img.shields.io/badge/Automated_Tests-25-blue?style=flat-square)
 
-A RAG assistant for 700+ page textbooks. It answers with page citations and supporting diagrams, and can write chapter summaries, topic outlines and exam key points.
+A full-stack machine learning platform for environmental
+risk monitoring, anomaly detection, forecasting, and
+location-based decision support.
 
-- Hybrid retrieval: dense search + BM25, merged with reciprocal rank fusion, then reranked with a cross-encoder
-- Layout-aware ingestion with Docling that keeps section and page metadata and splits tables with repeated headers
-- Background diagram captioning with a vision model, and resumable processing keyed by file hash
+**Engineering Highlights**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docling-6E40C9?style=flat-square" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square" />
-  <img src="https://img.shields.io/badge/BM25-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+- Monitors seven environmental indicators across 20
+  locations in Pune and Mumbai.
+- Random Forest and XGBoost ensemble for environmental
+  risk prediction.
+- Achieved 91% balanced accuracy against an 80% baseline
+  using a temporal split of simulated sensor data.
+- Detected 98% of high-risk periods in the evaluation.
+- Hybrid anomaly detection using physical-limit rules
+  and Isolation Forest.
+- Interactive risk visualization, site-suitability
+  assessment, and scenario simulation.
+- PostgreSQL persistence with database migrations,
+  seeding scripts, and CSV fallback.
+
+**Tech Stack**
+
+`Python` `FastAPI` `React` `Scikit-learn`
+`XGBoost` `PostgreSQL` `Supabase` `pytest`
 
 ---
 
-## 🛠️ Tech stack
+## Technical Skills
 
-| Area | Tools |
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+</p>
+
+### Backend Engineering & Databases
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Alembic-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
+</p>
+
+### Generative AI & LLM Engineering
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+</p>
+
+- Retrieval-Augmented Generation (RAG)
+- Dense and Sparse Retrieval
+- Hybrid Search and Reciprocal Rank Fusion
+- Cross-Encoder Reranking
+- Text-to-SQL Systems
+- Prompt Engineering
+- LLM Evaluation
+- Vector Databases and Embeddings
+
+### Machine Learning & Data Science
+
+<p>
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+</p>
+
+- Supervised and Unsupervised Learning
+- Time-Series Forecasting
+- Anomaly Detection
+- Feature Engineering
+- Model Evaluation and Experiment Tracking
+
+### DevOps, Testing & Developer Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+</p>
+
+- Unit and Integration Testing
+- Test Coverage
+- Continuous Integration
+- Containerization
+- Version Control
+- Database Migrations
+
+---
+
+## Engineering Interests
+
+| Domain | Areas of Interest |
 |---|---|
-| **Languages** | Python, SQL, Java, C++ |
-| **Machine Learning** | Scikit-learn, XGBoost, Pandas, NumPy, PySpark, time-series forecasting, anomaly detection |
-| **GenAI** | RAG, hybrid search, cross-encoder reranking, text-to-SQL agents, prompt engineering, LLM evaluation, LangChain, ChromaDB, sentence-transformers, Groq |
-| **Backend & Data** | FastAPI, PostgreSQL, Supabase, SQLAlchemy, React |
-| **Tools** | Linux (Ubuntu), Docker, Git/GitHub, pytest, MLflow, Power BI, Claude Code, ChatGPT, GitHub Copilot |
+| Backend Engineering | REST APIs, caching, database design, scalable services |
+| Generative AI | RAG, LLM applications, AI agents, retrieval optimization |
+| Applied AI | Intelligent automation, NLP, text-to-SQL |
+| Machine Learning | Forecasting, anomaly detection, model evaluation |
+| Software Engineering | System design, testing, CI/CD, clean architecture |
+| Data Engineering | SQL optimization, data pipelines, data processing |
 
 ---
 
-<table>
-<tr>
-<td valign="top" width="50%">
+## Education
 
-### 📜 Certifications
+**Bachelor of Engineering — Computer Engineering**
 
-- **AI & Data Science**, Drishti CPS (IIT Indore), 2026
-- **Python**, Kaggle, 2026
-- **SQL**, Intellipaat, 2026
+Honours in Data Science
 
-</td>
-<td valign="top" width="50%">
+Nutan Maharashtra Institute of Engineering and Technology (NMIET)
 
-### 🤝 Activities
+Savitribai Phule Pune University (SPPU)
 
-- **Technical Assistant**, Technical Club, NMIET
-- **Bootcamp Mentor**: mentored 100+ junior students in programming and problem-solving
-
-</td>
-</tr>
-</table>
-
-## 🎯 Right now
-
-- 🔬 Running the AskDB evaluation and publishing the accuracy results
-- 🌐 Deploying my projects with live demo links
-- 💼 Looking for a Software / ML / GenAI internship starting 2027
+**2023 – 2027 | CGPA: 8.57/10**
 
 ---
 
-<p align="center"><i>Thanks for stopping by. If a project is useful to you, a ⭐ is appreciated.</i></p>
+## Certifications
+
+- **AI & Data Science** — Drishti CPS, IIT Indore
+- **Python** — Kaggle
+- **SQL** — Intellipaat
+
+---
+
+## Leadership & Activities
+
+- **Technical Assistant — Technical Club, NMIET**
+- **Bootcamp Mentor** — Mentored 100+ junior students
+  in programming and problem-solving.
+- Participated in technical events, collaborative
+  projects, and hackathons.
+
+---
+
+## Currently Working On
+
+- Improving backend architecture and API reliability.
+- Evaluating and optimizing text-to-SQL pipelines.
+- Improving retrieval quality in RAG applications.
+- Strengthening system design and data structures.
+- Deploying projects and improving technical documentation.
+- Exploring scalable AI-powered software systems.
+
+---
+
+## Open to Opportunities
+
+I am currently open to internships and entry-level
+opportunities in:
+
+- Python Backend Development
+- Software Engineering
+- Generative AI Engineering
+- Applied AI Engineering
+- LLM Engineering
+- Machine Learning Engineering
+
+Interested in opportunities involving real-world
+engineering challenges, intelligent software systems,
+and scalable backend infrastructure.
+
+---
+
+<p align="center">
+  <b>Build. Test. Evaluate. Improve.</b>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhishek-bhosale-6b0760292/">LinkedIn</a>
+  •
+  <a href="mailto:abhishekbhosale0511@gmail.com">Email</a>
+  •
+  <a href="https://github.com/abh511?tab=repositories">Projects</a>
+</p>
