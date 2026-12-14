@@ -32,7 +32,7 @@ Final-year Computer Engineering student (Honours in Data Science) at NMIET, SPPU
 <tr>
 <td align="center"><h2>100</h2>Concurrent buyers tested<br/><sub>SeatSure · zero duplicate seats</sub></td>
 <td align="center"><h2>5.5×</h2>Search query speedup<br/><sub>SeatSure · 50K events</sub></td>
-<td align="center"><h2>300</h2>Jobs processed once in test<br/><sub>Kharcha · 3 workers</sub></td>
+<td align="center"><h2>99%</h2>Phase 2 test coverage<br/><sub>Conduit · 63 tests</sub></td>
 <td align="center"><h2>1,126</h2>PDF pages indexed<br/><sub>AwarePDF · ~5 min</sub></td>
 </tr>
 </table>
@@ -40,6 +40,21 @@ Final-year Computer Engineering student (Honours in Data Science) at NMIET, SPPU
 ## Featured projects
 
 ### Backend & infrastructure
+
+### ⭐ [Conduit](https://github.com/abh511/conduit) — Self-hosted LLM gateway
+
+![Status](https://img.shields.io/badge/status-in_development-EA580C?style=flat-square) ![Tests](https://img.shields.io/badge/phase_2_tests-63-2563EB?style=flat-square) ![Coverage](https://img.shields.io/badge/phase_2_coverage-99%25-16A34A?style=flat-square)
+
+OpenAI-compatible API gateway designed to unify multiple model providers behind one endpoint.
+
+- Async provider adapters, model routing, standardized errors and structured request logging.
+- Separate liveness/readiness checks, async database pools and isolated migrations.
+- Phase 2 verified SDK compatibility against a mock provider; real Groq/OpenRouter calls were not yet verified in the progress record.
+- Authentication, rate limiting, caching, failover and cost tracking are part of the broader gateway design.
+
+`Python` `FastAPI` `httpx` `PostgreSQL` `Redis` `SQLAlchemy` `Alembic` `pytest`
+
+[Development progress](https://github.com/abh511/conduit/blob/main/PROGRESS.md)
 
 ### [SeatSure](https://github.com/abh511/SeatSure) — Concurrent ticket booking platform
 
@@ -55,41 +70,6 @@ Full-stack event booking with live seat selection, ten-minute holds and Razorpay
 `TypeScript` `Express` `PostgreSQL` `Redis` `Prisma` `BullMQ` `React` `Docker`
 
 [Measured results](https://github.com/abh511/SeatSure/blob/main/docs/RESULTS.md)
-
-### [Conduit](https://github.com/abh511/conduit) — Self-hosted LLM gateway
-
-![Status](https://img.shields.io/badge/status-in_development-EA580C?style=flat-square) ![Tests](https://img.shields.io/badge/phase_2_tests-63-2563EB?style=flat-square) ![Coverage](https://img.shields.io/badge/phase_2_coverage-99%25-16A34A?style=flat-square)
-
-OpenAI-compatible API gateway designed to unify multiple model providers behind one endpoint.
-
-- Async provider adapters, model routing, standardized errors and structured request logging.
-- Separate liveness/readiness checks, async database pools and isolated migrations.
-- Phase 2 verified SDK compatibility against a mock provider; real Groq/OpenRouter calls were not yet verified in the progress record.
-- Authentication, rate limiting, caching, failover and cost tracking are part of the broader gateway design.
-
-`Python` `FastAPI` `httpx` `PostgreSQL` `Redis` `SQLAlchemy` `Alembic` `pytest`
-
-[Development progress](https://github.com/abh511/conduit/blob/main/PROGRESS.md)
-
-### [Kharcha](https://github.com/abh511/Kharcha) — Automated UPI expense tracking
-
-![Tests](https://img.shields.io/badge/tests-38-16A34A?style=flat-square) ![Queue](https://img.shields.io/badge/concurrency_test-300_jobs-2563EB?style=flat-square)
-
-Turns bank SMS messages into categorized transactions, budgets and spending insights.
-
-- Transactional outbox and durable PostgreSQL queue using SKIP LOCKED, leases and heartbeats.
-- Crash recovery, exponential-backoff retries, dead-letter replay and LISTEN/NOTIFY.
-- Idempotent ingestion and UPI-reference deduplication; a test processed 300 jobs once across three workers.
-- Android SMS forwarding, React PWA and bank-statement import.
-
-`TypeScript` `Node.js` `Fastify` `PostgreSQL` `React` `Kotlin` `Docker`
-
-<details>
-<summary>View dashboard</summary>
-
-<img src="https://raw.githubusercontent.com/abh511/Kharcha/main/docs/desktop-overview.png" alt="Kharcha dashboard" width="90%"/>
-
-</details>
 
 ### AI engineering & research
 
@@ -143,6 +123,26 @@ Converts business questions into PostgreSQL queries, tables, charts and short an
 | [IEEE-CIS Fraud Detection](https://github.com/abh511/IEEE-Fraud-detection) | Temporal validation, feature engineering, XGBoost/LightGBM and cost-sensitive thresholds |
 | [Customer Segmentation](https://github.com/abh511/Customer_Segmentation) | KMeans segmentation, churn prediction, SHAP and Streamlit |
 | [Sales Forecasting](https://github.com/abh511/Sales-Forecasting) | Retail sales forecasting on the Superstore dataset |
+
+### [Kharcha](https://github.com/abh511/Kharcha) — Automated UPI expense tracking
+
+![Tests](https://img.shields.io/badge/tests-38-16A34A?style=flat-square) ![Queue](https://img.shields.io/badge/concurrency_test-300_jobs-2563EB?style=flat-square)
+
+Turns bank SMS messages into categorized transactions, budgets and spending insights.
+
+- Transactional outbox and durable PostgreSQL queue using SKIP LOCKED, leases and heartbeats.
+- Crash recovery, exponential-backoff retries, dead-letter replay and LISTEN/NOTIFY.
+- Idempotent ingestion and UPI-reference deduplication; a test processed 300 jobs once across three workers.
+- Android SMS forwarding, React PWA and bank-statement import.
+
+`TypeScript` `Node.js` `Fastify` `PostgreSQL` `React` `Kotlin` `Docker`
+
+<details>
+<summary>View dashboard</summary>
+
+<img src="https://raw.githubusercontent.com/abh511/Kharcha/main/docs/desktop-overview.png" alt="Kharcha dashboard" width="90%"/>
+
+</details>
 
 ## Technical stack
 
